@@ -49,3 +49,4 @@ public/js/faux*
 public/css/main*
 
 server/rev-manifest.json
+config.bat
