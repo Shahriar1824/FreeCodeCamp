@@ -68,8 +68,8 @@
   "license": "MIT",
   "scripts": {
     "prebuild": "npm run build:frame-runner && node ../tools/scripts/ensure-env.js",
-    "build": "node --max_old_space_size=7168 node_modules/gatsby-cli build",
-    "build:frame-runner": "webpack --env.production --config ./webpack-frame-runner.js",
+    "build": "node init && node --max_old_space_size=7168 node_modules/gatsby-cli build",
+    "build:frame-runner": "node init && webpack --env.production --config ./webpack-frame-runner.js",
     "predevelop": "npm run prebuild",
     "develop": "gatsby develop",
     "format:gatsby": "prettier-eslint --write --trailing-comma none --single-quote './gatsby-*.js'",
