@@ -15,7 +15,7 @@
     "test:curriculum": "echo 'Warning: TODO - Define Testing.'",
     "test:server": "echo 'Warning: TODO - Define Testing.'",
     "test:tools": "jest ./tools",
-    "start-develop": "node ./tools/scripts/start-develop.js"
+    "start-develop": "node init && node ./tools/scripts/start-develop.js"
   },
   "devDependencies": {
     "cross-env": "^5.2.0",
